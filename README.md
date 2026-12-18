@@ -121,9 +121,9 @@ Next, type 'cd airootfs' and do this (as root):
 
 `cp -r etc / && cp -r usr /`
 
-ℹ️Before doing next step, remove `NRPM-Linux` folder on root (/)
+ℹ️Before doing next step, remove `NRPM-Linux-Testing-Mode` folder on root (/)
 
-`rm -rf /NRPM-Linux`
+`rm -rf /NRPM-Linux-Testing-Mode`
 
 And then, type `su - [USERNAME]`
 
@@ -131,7 +131,7 @@ And then, type `su - [USERNAME]`
 
 Once you in as a user, you must clone `NRPM-Linux` again:
 
-`git clone https://github.com/81bx/NRPM-Linux`
+`git clone https://github.com/NRPM-Linux/NRPM-Linux-Testing-Mode`
 
 Then type these (on your home folder):
 
@@ -167,23 +167,23 @@ Next, type 'cd airootfs' and do this (as root):
 
 `cp -r etc / && cp -r usr /`
 
-ℹ️Before doing next step, remove `NRPM-Linux` folder on root (/)
+ℹ️Before doing next step, remove `NRPM-Linux-Testing-Mode` folder on root (/)
 
-`rm -rf /NRPM-Linux`
+`rm -rf /NRPM-Linux-Testing-Mode`
 
 And then, type `su - [USERNAME]`
 
 ℹ️Replace `[USERNAME]` to put your user you just created.
 
-Once you in as a user, you must clone `NRPM-Linux` again:
+Once you in as a user, you must clone `NRPM-Linux-Testing-Mode` again:
 
-`git clone https://github.com/81bx/NRPM-Linux`
+`git clone https://github.com/NRPM-Linux/NRPM-Linux-Testing-Mode`
 
 Then type these (on your home folder):
 
 `mkdir ~/.config`
 
-`cd ~/NRPM-Linux/airootfs/config/`
+`cd ~/NRPM-Linux-Testing-Mode/airootfs/config/`
 
 `cp -r fastfetch ~/.config`
 

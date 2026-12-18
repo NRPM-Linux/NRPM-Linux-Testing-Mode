@@ -1,5 +1,5 @@
 NAME="NRPM Linux"
-PRETTY_NAME="NRPM Linux"
+PRETTY_NAME="NRPM Linux: Testing"
 ID="nrpmlinux"
 ID_LIKE="hinnka arch"
 BUILD_ID="rolling"

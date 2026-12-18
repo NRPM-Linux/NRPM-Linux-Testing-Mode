@@ -1,6 +1,6 @@
-## Welcome to NRPM Linux
+## Welcome to NRPM Linux: Testing Mode
 
-## NRPM Linux is the only way to use Arch Linux | Free, installation script out-of-the-box, Free source, Trusted for everyone.
+## Same as NRPM Linux, but with testing repos enabled
 
 ### 👌Getting started for the installation
 
@@ -8,7 +8,7 @@
 
 ℹ️You now can switch from existing Arch LInux to NRPM Linux without even reinstalling Arch Linux just for this
 
-ℹ️See [system requirements](https://github.com/81bx/NRPM-Linux/blob/main/SYSREQ.md) before install
+ℹ️See [system requirements](https://github.com/NRPM-Linux/NRPM-Linux-Testing-Mode/blob/main/SYSREQ.md) before install
 
 ----------------------
 
@@ -24,9 +24,9 @@ Follow these steps on chroot:
 
 ℹ️Replace `[USERNAME]` to put your user you just created.
 
-`git clone https://github.com/81bx/NRPM-Linux`
+`git clone https://github.com/NRPM-Linux/NRPM-Linux-Testing-Mode`
 
-`cd NRPM-Linux`
+`cd NRPM-Linux-Testing-Mode`
 
 `sh autoinstall.sh`
 
@@ -47,15 +47,15 @@ Follow these steps on chroot:
 `sh autoinstall-without-gaming-and-other.sh`
 
 
-[Source (autoinstall.sh)](https://github.com/81bx/NRPM-Linux/blob/main/autoinstall.sh)
+[Source (autoinstall.sh)]([https://github.com/81bx/NRPM-Linux](https://github.com/NRPM-Linux/NRPM-Linux-Testing-Mode)/blob/main/autoinstall.sh)
 
-[Source (autoinstall-noaur.sh)](https://github.com/81bx/NRPM-Linux/blob/main/autoinstall-noaur.sh)
+[Source (autoinstall-noaur.sh)](https://github.com/NRPM-Linux/NRPM-Linux-Testing-Mode/blob/main/autoinstall-noaur.sh)
 
-[Source (autoinstall-no-nvidia.sh)](https://github.com/81bx/NRPM-Linux/blob/main/autoinstall-no-nvidia.sh)
+[Source (autoinstall-no-nvidia.sh)](https://github.com/NRPM-Linux/NRPM-Linux-Testing-Mode/blob/main/autoinstall-no-nvidia.sh)
 
-[Source (autoinstall-no-nvidia-and-aur.sh)](https://github.com/81bx/NRPM-Linux/blob/main/autoinstall-no-nvidia-and-aur.sh)
+[Source (autoinstall-no-nvidia-and-aur.sh)](https://github.com/NRPM-Linux/NRPM-Linux-Testing-Mode/blob/main/autoinstall-no-nvidia-and-aur.sh)
 
-[Source (autoinstall-without-gaming-and-other.sh)](https://github.com/81bx/NRPM-Linux/blob/main/autoinstall-without-gaming-and-other.sh)
+[Source (autoinstall-without-gaming-and-other.sh)](https://github.com/NRPM-Linux/NRPM-Linux-Testing-Mode/blob/main/autoinstall-without-gaming-and-other.sh)
 
 With Cinnamon Desktop version:
 
@@ -77,15 +77,15 @@ With Cinnamon Desktop version:
 
 `sh autoinstall-cinnamon-without-gaming-and-other.sh`
 
-[Source (autoinstall-cinnamon.sh)](https://github.com/81bx/NRPM-Linux/blob/main/autoinstall-cinnamon.sh)
+[Source (autoinstall-cinnamon.sh)](https://github.com/NRPM-Linux/NRPM-Linux-Testing-Mode/blob/main/autoinstall-cinnamon.sh)
 
-[Source (autoinstall-cinnamon-noaur.sh)](https://github.com/81bx/NRPM-Linux/blob/main/autoinstall-cinnamon-noaur.sh)
+[Source (autoinstall-cinnamon-noaur.sh)](https://github.com/NRPM-Linux/NRPM-Linux-Testing-Modeblob/main/autoinstall-cinnamon-noaur.sh)
 
-[Source (autoinstall-cinnamon-no-nvidia.sh)](https://github.com/81bx/NRPM-Linux/blob/main/autoinstall-cinnamon-no-nvidia.sh)
+[Source (autoinstall-cinnamon-no-nvidia.sh)](https://github.com/NRPM-Linux/NRPM-Linux-Testing-Mode/blob/main/autoinstall-cinnamon-no-nvidia.sh)
 
-[Source (autoinstall-cinnamon-no-nvidia-and-aur.sh)](https://github.com/81bx/NRPM-Linux/blob/main/autoinstall-cinnamon-no-nvidia-and-aur.sh)
+[Source (autoinstall-cinnamon-no-nvidia-and-aur.sh)](https://github.com/NRPM-Linux/NRPM-Linux-Testing-Mode/blob/main/autoinstall-cinnamon-no-nvidia-and-aur.sh)
 
-[Source (autoinstall-cinnamon-without-gaming-and-other.sh)](https://github.com/81bx/NRPM-Linux/blob/main/autoinstall-cinnamon-without-gaming-and-other.sh)
+[Source (autoinstall-cinnamon-without-gaming-and-other.sh)](https://github.com/NRPM-Linux/NRPM-Linux-Testing-Mode/blob/main/autoinstall-cinnamon-without-gaming-and-other.sh)
 
 ----------------------
 
@@ -101,13 +101,13 @@ If installed, type `git clone https://github.com/81bx/NRPM-Linux`
 
 If cloned, type `cd NRPM-Linux`, here are these sctipts:
 
-[Source (litepackages-cinnamon.sh)](https://github.com/81bx/NRPM-Linux/blob/main/litepackages-cinnamon.sh)
+[Source (litepackages-cinnamon.sh)](https://github.com/NRPM-Linux/NRPM-Linux-Testing-Mode/blob/main/litepackages-cinnamon.sh)
 
-[Source (litepackages.sh)](https://github.com/81bx/NRPM-Linux/blob/main/litepackages.sh)
+[Source (litepackages.sh)](https://github.com/NRPM-Linux/NRPM-Linux-Testing-Mode/blob/main/litepackages.sh)
 
-[Source (normalpackages-cinnamon.sh)](https://github.com/81bx/NRPM-Linux/blob/main/normalpackages-cinnamon.sh)
+[Source (normalpackages-cinnamon.sh)](https://github.com/NRPM-Linux/NRPM-Linux-Testing-Mode/blob/main/normalpackages-cinnamon.sh)
 
-[Source (normalpackages.sh)](https://github.com/81bx/NRPM-Linux/blob/main/normalpackages.sh)
+[Source (normalpackages.sh)](https://github.com/NRPM-Linux/NRPM-Linux-Testing-Mode/blob/main/normalpackages.sh)
 
 If you want normal packages, type this:
 
@@ -209,9 +209,9 @@ To install it:
 
 `sh gamingpackages-no-nvidia.sh`
 
-[Source (gamingpackages.sh)](https://github.com/81bx/NRPM-Linux/blob/main/gamingpackages.sh)
+[Source (gamingpackages.sh)](https://github.com/NRPM-Linux/NRPM-Linux-Testing-Mode/blob/main/gamingpackages.sh)
 
-[Source (gamingpackages-no-nvidia.sh)](https://github.com/81bx/NRPM-Linux/blob/main/gamingpackages-no-nvidia.sh)
+[Source (gamingpackages-no-nvidia.sh)](https://github.com/NRPM-Linux/NRPM-Linux-Testing-Mode/blob/main/gamingpackages-no-nvidia.sh)
 
 ----------------------
 
@@ -221,7 +221,7 @@ If you want to install AUR:
 
 `sh yayaur.sh`
 
-[Source (yayaur.sh)](https://github.com/81bx/NRPM-Linux/blob/main/yayaur.sh)
+[Source (yayaur.sh)](https://github.com/NRPM-Linux/NRPM-Linux-Testing-Mode/blob/main/yayaur.sh)
 
 ----------------------
 

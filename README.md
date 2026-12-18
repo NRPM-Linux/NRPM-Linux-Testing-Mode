@@ -97,9 +97,9 @@ You can install it manually.
 
 `pacman -Sy --needed git`
 
-If installed, type `git clone https://github.com/81bx/NRPM-Linux`
+If installed, type `git clone https://github.com/NRPM-Linux/NRPM-Linux-Testing-Mode`
 
-If cloned, type `cd NRPM-Linux`, here are these sctipts:
+If cloned, type `cd NRPM-Linux-Testing-Mode`, here are these sctipts:
 
 [Source (litepackages-cinnamon.sh)](https://github.com/NRPM-Linux/NRPM-Linux-Testing-Mode/blob/main/litepackages-cinnamon.sh)
 

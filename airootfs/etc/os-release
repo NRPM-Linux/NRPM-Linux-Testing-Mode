@@ -1,4 +1,4 @@
-NAME="NRPM Linux"
+NAME="NRPM Linux forked"
 PRETTY_NAME="NRPM Linux: Testing"
 ID="nrpmlinux"
 ID_LIKE="hinnka arch"

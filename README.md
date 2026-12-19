@@ -4,6 +4,8 @@
 
 ### 👌Getting started for the installation
 
+ℹ️For official: [click this](https://github.com/81bx/NRPM-Linux)
+
 ℹ️This is for fresh installed Arch Linux system and must be a chroot
 
 ℹ️You now can switch from existing Arch LInux to NRPM Linux without even reinstalling Arch Linux just for this

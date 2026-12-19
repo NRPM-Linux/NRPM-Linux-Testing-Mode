@@ -1,6 +1,6 @@
 ## Welcome to NRPM Linux: Testing Mode
 
-## Same as NRPM Linux, but with testing repos enabled
+## Fork version of NRPM Linux with testing repos enabled
 
 ### 👌Getting started for the installation
 
